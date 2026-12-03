@@ -14,4 +14,15 @@ const cities=["全部","东莞","广州","深圳","成都","上海","北京"];co
 };const eventOrder=function eventOrder(event, today) {
   const start = bounds(event).start;
   return start ? (start < today ? today : start) : "9999-12-31";
-};const oldFiltered=filtered;filtered=function(){const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Shanghai'});return oldFiltered().filter(e=>available(e,today)).sort((a,b)=>eventOrder(a,today).localeCompare(eventOrder(b,today))||a.city.localeCompare(b.city,'zh-CN')||a.title.localeCompare(b.title,'zh-CN'))};render();
+};const oldFiltered=filtered;filtered=function(){const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Shanghai'});return oldFiltered().filter(e=>available(e,today)).sort((a,b)=>eventOrder(a,today).localeCompare(eventOrder(b,today))||a.city.localeCompare(b.city,'zh-CN')||a.title.localeCompare(b.title,'zh-CN'))};render();;const visible=function visible(event, interests, today, showDismissed = false) {
+  return available(event, today) && (showDismissed || !["已看过","不感兴趣"].includes(interests[event.id]));
+};const futureItems=function futureItems(events, focus, interests, today, city="全部") {
+  return focus.items.flatMap(item=>{
+    const event=events.find(e=>e.id===item.eventId);
+    if(!event || (city!=="全部"&&event.city!==city) || !visible(event,interests,today)) return [];
+    const start=bounds(event).start;
+    if(start && start<=today) return [];
+    if(!start && !/待|延期|预计/.test(event.date)) return [];
+    return [{...event,...item}];
+  }).sort((a,b)=>(bounds(a).start||"9999").localeCompare(bounds(b).start||"9999"));
+};const FUTURE_FOCUS={"policy":"重点项目一经可靠公告即可收录，不受半年窗口限制；日期未定不得补造。首次确认即提醒，开票、定档、改期再提醒。","items":[{"eventId":"sz-jingmeng-202612","reason":"陈佩斯主演的重点话剧，便于提前安排深圳周末。","stage":"已公布日期，余票待查","nextCheck":"2026-12-08"},{"eventId":"bj-yuandadu","reason":"国家大剧院历史题材原创话剧，可结合出差提前规划。","stage":"已公布日期，余票待查","nextCheck":"2026-12-08"},{"eventId":"sh-hirst","reason":"浦东美术馆已公布的大型艺术家个展，提前保留旅行线索。","stage":"馆方预告，预约信息待跟进","nextCheck":"2026-12-10"},{"eventId":"sh-sakya","reason":"重要藏传佛教文物专题展，虽延期仍保留长期追踪。","stage":"延期至2027年，日期及开票待官宣","nextCheck":"2026-12-15"}]};const futureRoot=document.createElement('section');futureRoot.className='audit-panel future-focus';document.querySelector('.content-head').before(futureRoot);const beforeFocusRender=render;render=function(){beforeFocusRender();const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Shanghai'});const rows=futureItems(EVENTS,FUTURE_FOCUS,interests,today,city);futureRoot.innerHTML='<h2>未来重点关注 · '+esc(city)+'</h2><p>可靠消息一经公布即提前关注，不受半年限制；未定日期不补造。</p>'+rows.map(e=>'<article><p>'+esc(e.city)+' · '+esc(e.date)+'</p><h3>'+esc(e.title)+'</h3><p>'+esc(e.reason)+'</p><p>'+esc(e.stage)+' · 下次复核：'+esc(e.nextCheck)+'</p><a target="_blank" rel="noreferrer" href="'+esc(e.source)+'">阅读原始公告 / 新闻</a><button data-focus-open="'+esc(e.id)+'">详情与预约信息</button></article>').join('')+(rows.length?'':'<p>该城市暂无已核实的未来重点项目；不代表没有活动。</p>');futureRoot.querySelectorAll('[data-focus-open]').forEach(b=>b.onclick=()=>openModal(b.dataset.focusOpen))};render();
