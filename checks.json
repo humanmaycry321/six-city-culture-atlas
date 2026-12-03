@@ -1,0 +1,767 @@
+{
+  "publishedDate": "2026-12-03",
+  "lastCompleteCheck": null,
+  "scope": "本周重建与扩充；仍有未完成入口，不宣称全覆盖",
+  "checks": [
+    {
+      "city": "东莞",
+      "layer": "A0",
+      "name": "东莞12月演出月历",
+      "source": "https://webzdg.sun0769.com/web/news/content/954176?share=1",
+      "result": "核对玉兰、松山湖8项，余票未查",
+      "status": "checked",
+      "checkedAt": "2026-12-03",
+      "evidence": "https://webzdg.sun0769.com/web/news/content/954176?share=1"
+    },
+    {
+      "city": "成都",
+      "layer": "A0",
+      "name": "川观12月剧目综述",
+      "source": "https://cbgc.scol.com.cn/news/8188363",
+      "result": "核对6剧目；不代表各院全分类完成",
+      "status": "checked",
+      "checkedAt": "2026-12-03",
+      "evidence": "https://cbgc.scol.com.cn/news/8188363"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "四川大剧院单项官宣",
+      "source": "https://m.weibo.cn/2/detail/5361234086201770",
+      "result": "天边的红云",
+      "status": "checked",
+      "checkedAt": "2026-12-03",
+      "evidence": "https://m.weibo.cn/2/detail/5361234086201770"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "高新中演单项官宣",
+      "source": "https://www.sina.cn/news/detail/5371370842096108.html",
+      "result": "秘密花园",
+      "status": "checked",
+      "checkedAt": "2026-12-03",
+      "evidence": "https://www.sina.cn/news/detail/5371370842096108.html"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "成都博物馆临展目录",
+      "source": "https://www.cdmuseum.com/linzhan/index.html",
+      "result": "珠玉、威基伍德",
+      "status": "checked",
+      "checkedAt": "2026-12-03",
+      "evidence": "https://www.cdmuseum.com/linzhan/index.html"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "东盟美术馆",
+      "source": "https://msys.cdu.edu.cn/cddmmsg/info/1011/1392.htm",
+      "result": "天府风情至12/15",
+      "status": "checked",
+      "checkedAt": "2026-12-03",
+      "evidence": "https://msys.cdu.edu.cn/cddmmsg/info/1011/1392.htm"
+    },
+    {
+      "city": "深圳",
+      "layer": "A0",
+      "name": "深圳文旅展览列表",
+      "source": "https://wtl.sz.gov.cn/bsfw/mzwhhd/mzzl/index.html",
+      "result": "丰子恺截止日、秦戎展；不能照搬过期列表",
+      "status": "checked",
+      "checkedAt": "2026-12-03",
+      "evidence": "https://wtl.sz.gov.cn/bsfw/mzwhhd/mzzl/index.html"
+    },
+    {
+      "city": "深圳",
+      "layer": "B",
+      "name": "创意十二月公告",
+      "source": "https://wtl.sz.gov.cn/xxgk/qt/gzdt/content/post_13092428.html",
+      "result": "12/4—6市集、何以甲骨",
+      "status": "checked",
+      "checkedAt": "2026-12-03",
+      "evidence": "https://wtl.sz.gov.cn/xxgk/qt/gzdt/content/post_13092428.html"
+    },
+    {
+      "city": "深圳",
+      "layer": "B",
+      "name": "福田会展中心日历",
+      "source": "https://www.szcec.com/szcec/cn-schedule/zl/index.html",
+      "result": "已读取当前日历但未找到艺术深圳正文；不作为日期确认证据，该项目改用专业媒体转载公告并标明待主办方复核",
+      "status": "checked",
+      "checkedAt": "2026-12-03",
+      "evidence": "https://www.szcec.com/szcec/cn-schedule/zl/index.html"
+    },
+    {
+      "city": "广州",
+      "layer": "A1",
+      "name": "广东美术馆展览列表及新展详情",
+      "source": "https://www.gdmoa.org/Exhibition/",
+      "result": "海上观潮、光华永续、字由人二",
+      "status": "checked",
+      "checkedAt": "2026-12-03",
+      "evidence": "https://www.gdmoa.org/Exhibition/"
+    },
+    {
+      "city": "广州",
+      "layer": "A1",
+      "name": "广东省博物馆新展",
+      "source": "https://www.gdmuseum.org.cn/cn/col48/18237",
+      "result": "古粤溯流及长征主题展",
+      "status": "checked",
+      "checkedAt": "2026-12-03",
+      "evidence": "https://www.gdmuseum.org.cn/cn/col48/18237"
+    },
+    {
+      "city": "上海",
+      "layer": "A1",
+      "name": "上海博物馆首页与珠宝展",
+      "source": "https://www.shanghaimuseum.cn/mu/frontend/pg/index",
+      "result": "新罗、美洲、瓷器续留，补珠宝展",
+      "status": "checked",
+      "checkedAt": "2026-12-03",
+      "evidence": "https://www.shanghaimuseum.cn/mu/frontend/pg/index"
+    },
+    {
+      "city": "上海",
+      "layer": "A1",
+      "name": "浦东美术馆预告",
+      "source": "https://www.museumofartpd.org.cn/exhibitionwill",
+      "result": "赫斯特预告",
+      "status": "checked",
+      "checkedAt": "2026-12-03",
+      "evidence": "https://www.museumofartpd.org.cn/exhibitionwill"
+    },
+    {
+      "city": "上海",
+      "layer": "A0",
+      "name": "中国航海博物馆白银展公告",
+      "source": "https://jtw.sh.gov.cn/xydt/20261127/b82bde019b5542eab07453f056bd024c.html",
+      "result": "核对展期",
+      "status": "checked",
+      "checkedAt": "2026-12-03",
+      "evidence": "https://jtw.sh.gov.cn/xydt/20261127/b82bde019b5542eab07453f056bd024c.html"
+    },
+    {
+      "city": "北京",
+      "layer": "A1",
+      "name": "国家大剧院元大都公告",
+      "source": "https://www.chncpa.org/zxdtxlm/rdjjjhlm/rdjj_wx/202611/t20261103_296892.shtml",
+      "result": "单项开票及休演日",
+      "status": "checked",
+      "checkedAt": "2026-12-03",
+      "evidence": "https://www.chncpa.org/zxdtxlm/rdjjjhlm/rdjj_wx/202611/t20261103_296892.shtml"
+    },
+    {
+      "city": "北京",
+      "layer": "A0",
+      "name": "北京政府永定门里活动页",
+      "source": "https://www.beijing.gov.cn/fwcj/calendar/whyc/6b0d1413b7f4100667466a4b.html",
+      "result": "核对12月8—20",
+      "status": "checked",
+      "checkedAt": "2026-12-03",
+      "evidence": "https://www.beijing.gov.cn/fwcj/calendar/whyc/6b0d1413b7f4100667466a4b.html"
+    },
+    {
+      "city": "北京",
+      "layer": "A1",
+      "name": "国博长征联展问答",
+      "source": "https://www.chnmuseum.cn/zx/gbxw/202610/t20261020_283188.shtml",
+      "result": "核对至3/15",
+      "status": "checked",
+      "checkedAt": "2026-12-03",
+      "evidence": "https://www.chnmuseum.cn/zx/gbxw/202610/t20261020_283188.shtml"
+    },
+    {
+      "city": "跨城",
+      "layer": "追踪",
+      "name": "咏春2027香港官方排期",
+      "source": "https://www.info.gov.hk/gia/general/202611/30/P2026113000246.htm",
+      "result": "1/29—31真人5场，12/1开票",
+      "status": "checked",
+      "checkedAt": "2026-12-03",
+      "evidence": "https://www.info.gov.hk/gia/general/202611/30/P2026113000246.htm"
+    },
+    {
+      "city": "跨城",
+      "layer": "B",
+      "name": "短展回测：典亚艺博",
+      "source": "https://m-news.artron.net/news/20260725/n2086676.html",
+      "result": "早期公告可发现11/26—29，已结束不入库",
+      "status": "checked",
+      "checkedAt": "2026-12-03",
+      "evidence": "https://m-news.artron.net/news/20260725/n2086676.html"
+    },
+    {
+      "city": "东莞",
+      "layer": "A1",
+      "name": "玉兰官方完整售票分类",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "东莞",
+      "layer": "A1",
+      "name": "松山湖官方完整售票分类",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "东莞",
+      "layer": "A1",
+      "name": "常平大剧院当前排期",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "东莞",
+      "layer": "A1",
+      "name": "文化莞家",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "东莞",
+      "layer": "A1",
+      "name": "市博物馆新馆当前展期",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "东莞",
+      "layer": "A1",
+      "name": "鸦片战争博物馆",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "东莞",
+      "layer": "A1",
+      "name": "东莞展览馆",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "东莞",
+      "layer": "A1",
+      "name": "岭南美术馆",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "东莞",
+      "layer": "A1",
+      "name": "莞城美术馆",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "东莞",
+      "layer": "A1",
+      "name": "松山湖望野博物馆",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "中演·成都大剧院完整排期",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "成都高新中演完整分类",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "城市音乐厅各厅完整排期",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "四川大剧院完整分类",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "锦江剧场/川剧院",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "成都艺术剧院/锦城艺术宫",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "金沙演艺综合体",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "四川博物院",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "金沙遗址博物馆",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "成都自然博物馆当前月历",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "成都美术馆当前目录",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "四川美术馆",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "成都当代影像馆",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "知美术馆",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "麓湖A4",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "荟萃蓉城/天府戏剧季逐项",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "成都",
+      "layer": "A1",
+      "name": "成都国际音乐剧节逐项",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "广州",
+      "layer": "A1",
+      "name": "广州大剧院完整分类",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "广州",
+      "layer": "A1",
+      "name": "广东艺术剧院",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "广州",
+      "layer": "A1",
+      "name": "友谊剧院",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "广州",
+      "layer": "A1",
+      "name": "广州话剧艺术中心",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "广州",
+      "layer": "A1",
+      "name": "广州博物馆",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "广州",
+      "layer": "A1",
+      "name": "南越王博物院",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "广州",
+      "layer": "A1",
+      "name": "广州艺术博物院动态展览详情",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "广州",
+      "layer": "A1",
+      "name": "广州美院美术馆",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "广州",
+      "layer": "A1",
+      "name": "时代美术馆",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "深圳",
+      "layer": "A1",
+      "name": "滨海艺术中心动态完整排期",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "深圳",
+      "layer": "A1",
+      "name": "深圳保利剧院",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "深圳",
+      "layer": "A1",
+      "name": "光明文化艺术中心完整排期",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "深圳",
+      "layer": "A1",
+      "name": "龙岗文化中心",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "深圳",
+      "layer": "A1",
+      "name": "坪山大剧院",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "深圳",
+      "layer": "A1",
+      "name": "深圳大剧院",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "深圳",
+      "layer": "A1",
+      "name": "南山文体中心",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "深圳",
+      "layer": "A1",
+      "name": "深圳博物馆完整展览",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "深圳",
+      "layer": "A1",
+      "name": "深圳美术馆完整目录",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "深圳",
+      "layer": "A1",
+      "name": "两馆完整目录",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "深圳",
+      "layer": "A1",
+      "name": "关山月美术馆",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "深圳",
+      "layer": "A1",
+      "name": "海上世界文化艺术中心",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "深圳",
+      "layer": "A1",
+      "name": "坪山美术馆",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "北京",
+      "layer": "A1",
+      "name": "首都博物馆",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "北京",
+      "layer": "A1",
+      "name": "中国美术馆",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "北京",
+      "layer": "A1",
+      "name": "故宫当前特展",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "北京",
+      "layer": "A1",
+      "name": "人艺动态完整排期",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "北京",
+      "layer": "A1",
+      "name": "国家大剧院戏剧舞蹈完整分类",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "上海",
+      "layer": "A1",
+      "name": "世博会博物馆",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "上海",
+      "layer": "A1",
+      "name": "上海当代艺术博物馆",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "上海",
+      "layer": "A1",
+      "name": "上海美术馆及重点民营机构",
+      "source": "官方公众号/官网（入口见Life Atlas来源地图）",
+      "status": "pending",
+      "result": "未完成逐项当前排期读取；不代表无活动"
+    },
+    {
+      "city": "东莞",
+      "layer": "C",
+      "name": "大麦全部要求分类",
+      "source": "大麦城市分类入口",
+      "status": "pending",
+      "result": "未完成分类全扫；不可用首页代替"
+    },
+    {
+      "city": "东莞",
+      "layer": "C",
+      "name": "猫眼全部要求分类",
+      "source": "猫眼城市分类入口",
+      "status": "pending",
+      "result": "未完成分类全扫；不可用首页代替"
+    },
+    {
+      "city": "东莞",
+      "layer": "C",
+      "name": "票星球全部要求分类",
+      "source": "票星球城市分类入口",
+      "status": "pending",
+      "result": "未完成分类全扫；不可用首页代替"
+    },
+    {
+      "city": "广州",
+      "layer": "C",
+      "name": "大麦全部要求分类",
+      "source": "大麦城市分类入口",
+      "status": "pending",
+      "result": "未完成分类全扫；不可用首页代替"
+    },
+    {
+      "city": "广州",
+      "layer": "C",
+      "name": "猫眼全部要求分类",
+      "source": "猫眼城市分类入口",
+      "status": "pending",
+      "result": "未完成分类全扫；不可用首页代替"
+    },
+    {
+      "city": "广州",
+      "layer": "C",
+      "name": "票星球全部要求分类",
+      "source": "票星球城市分类入口",
+      "status": "pending",
+      "result": "未完成分类全扫；不可用首页代替"
+    },
+    {
+      "city": "深圳",
+      "layer": "C",
+      "name": "大麦全部要求分类",
+      "source": "大麦城市分类入口",
+      "status": "pending",
+      "result": "未完成分类全扫；不可用首页代替"
+    },
+    {
+      "city": "深圳",
+      "layer": "C",
+      "name": "猫眼全部要求分类",
+      "source": "猫眼城市分类入口",
+      "status": "pending",
+      "result": "未完成分类全扫；不可用首页代替"
+    },
+    {
+      "city": "深圳",
+      "layer": "C",
+      "name": "票星球全部要求分类",
+      "source": "票星球城市分类入口",
+      "status": "pending",
+      "result": "未完成分类全扫；不可用首页代替"
+    },
+    {
+      "city": "成都",
+      "layer": "C",
+      "name": "大麦全部要求分类",
+      "source": "大麦城市分类入口",
+      "status": "pending",
+      "result": "未完成分类全扫；不可用首页代替"
+    },
+    {
+      "city": "成都",
+      "layer": "C",
+      "name": "猫眼全部要求分类",
+      "source": "猫眼城市分类入口",
+      "status": "pending",
+      "result": "未完成分类全扫；不可用首页代替"
+    },
+    {
+      "city": "成都",
+      "layer": "C",
+      "name": "票星球全部要求分类",
+      "source": "票星球城市分类入口",
+      "status": "pending",
+      "result": "未完成分类全扫；不可用首页代替"
+    },
+    {
+      "city": "深圳",
+      "layer": "A1",
+      "name": "艺术深圳主办方",
+      "source": "https://www.artshenzhen.com/",
+      "status": "failed",
+      "checkedAt": "2026-12-03",
+      "result": "本轮工具未能取得可读正文，需官方公众号复核"
+    },
+    {
+      "city": "深圳",
+      "layer": "A1",
+      "name": "南山博物馆官网",
+      "source": "https://www.nanshanmuseum.com/",
+      "status": "failed",
+      "checkedAt": "2026-12-03",
+      "result": "本轮工具未能取得可读正文，需官方公众号复核"
+    }
+  ]
+}
