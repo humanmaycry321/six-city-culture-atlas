@@ -1,8 +1,18 @@
 {
-  "publishedDate": "2026-12-03",
+  "publishedDate": "2026-12-10",
   "lastCompleteCheck": null,
   "scope": "本周重建与扩充；仍有未完成入口，不宣称全覆盖",
   "checks": [
+    {
+      "city": "广州",
+      "layer": "B",
+      "name": "大湾区十二月展讯",
+      "source": "https://m.sohu.com/a/1107677592_120046696",
+      "status": "checked",
+      "checkedAt": "2026-12-10",
+      "evidence": "https://m.sohu.com/a/1107677592_120046696",
+      "result": "黄金浪潮近期展讯列12月18日；馆方开幕与预约待复核"
+    },
     {
       "city": "东莞",
       "layer": "A0",
