@@ -1,8 +1,18 @@
 {
-  "publishedDate": "2026-12-10",
+  "publishedDate": "2026-12-15",
   "lastCompleteCheck": null,
   "scope": "本周重建与扩充；仍有未完成入口，不宣称全覆盖",
   "checks": [
+    {
+      "city": "成都",
+      "layer": "B",
+      "name": "成都亲子剧目报道",
+      "source": "https://sc.people.com.cn/n2/2026/1018/c345167-41725455.html",
+      "status": "checked",
+      "checkedAt": "2026-12-15",
+      "evidence": "https://sc.people.com.cn/n2/2026/1018/c345167-41725455.html",
+      "result": "核对《熊猫寻宝》公布场次；官方余票、适龄与入场限制待核"
+    },
     {
       "city": "广州",
       "layer": "B",
