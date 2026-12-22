@@ -1,8 +1,18 @@
 {
-  "publishedDate": "2026-12-15",
+  "publishedDate": "2026-12-22",
   "lastCompleteCheck": null,
   "scope": "本周重建与扩充；仍有未完成入口，不宣称全覆盖",
   "checks": [
+    {
+      "city": "成都",
+      "layer": "B",
+      "name": "成都高新中演新年演出季",
+      "source": "https://static.cdsb.com/micropub/Articles/202612/fed857791a4a55147db00207d157a3c8.html",
+      "status": "checked",
+      "checkedAt": "2026-12-22",
+      "evidence": "https://static.cdsb.com/micropub/Articles/202612/fed857791a4a55147db00207d157a3c8.html",
+      "result": "核对《李白》《马踏飞燕》排期；不代表全季及票务已查"
+    },
     {
       "city": "成都",
       "layer": "B",
