@@ -1,7 +1,279 @@
 {
   "publishedDate": "2026-12-29",
   "lastCompleteCheck": null,
-  "scope": "元旦前部分核查，补查成都特展、临展及亲子活动；不代表六城全量",
+  "scope": "元旦前四城展讯补查；逐馆账含未完成入口，不代表六城全量",
+  "venueChecks": [
+    {
+      "city": "成都",
+      "venue": "成都博物馆",
+      "onView": "compared",
+      "upcoming": "unverified",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://www.cdmuseum.com/linzhan/index.html",
+      "note": "临展目录及双年展已比对"
+    },
+    {
+      "city": "成都",
+      "venue": "四川博物院",
+      "onView": "compared",
+      "upcoming": "unverified",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://www.scmuseum.cn/Visit/Exhibition/ExhibitiomReview",
+      "note": "目录两项在展已比对"
+    },
+    {
+      "city": "成都",
+      "venue": "成都市美术馆",
+      "onView": "pending",
+      "upcoming": "pending"
+    },
+    {
+      "city": "成都",
+      "venue": "四川美术馆",
+      "onView": "pending",
+      "upcoming": "pending"
+    },
+    {
+      "city": "成都",
+      "venue": "成都自然博物馆",
+      "onView": "pending",
+      "upcoming": "pending"
+    },
+    {
+      "city": "成都",
+      "venue": "成都金沙遗址博物馆",
+      "onView": "confirmed_none",
+      "upcoming": "unverified",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://www.jinshasitemuseum.com/node/179",
+      "note": "馆方明确闭馆至2027-04-30"
+    },
+    {
+      "city": "成都",
+      "venue": "成都杜甫草堂博物馆",
+      "onView": "unverified",
+      "upcoming": "compared",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://news.chengdu.cn/2026/1224/6b2bfedb73acf671f89c131f.shtml",
+      "note": "春节计划已入未来关注，单项展览结束日待核"
+    },
+    {
+      "city": "成都",
+      "venue": "成都武侯祠博物馆",
+      "onView": "pending",
+      "upcoming": "pending"
+    },
+    {
+      "city": "成都",
+      "venue": "四川大学博物馆",
+      "onView": "unverified",
+      "upcoming": "unverified",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://www.scu.edu.cn/info/1202/40659.htm",
+      "note": "南迁展已比对，馆方全部在展未确认"
+    },
+    {
+      "city": "成都",
+      "venue": "A4美术馆",
+      "onView": "unverified",
+      "upcoming": "unverified",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://www.a4artmuseum.com/exhibitions/fuxiwanwutongxi/",
+      "note": "已补腹喜，A4X及节日工作坊仍待核"
+    },
+    {
+      "city": "成都",
+      "venue": "知美术馆",
+      "onView": "confirmed_none",
+      "upcoming": "unverified",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://weibo.com/2/detail/5353207112663239",
+      "note": "馆方休馆至预计2027春"
+    },
+    {
+      "city": "成都",
+      "venue": "成都当代影像馆",
+      "onView": "unverified",
+      "upcoming": "unverified",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://www.cdcim.cn/exhibitions",
+      "note": "展页标签与明确日期不一致，未当作在展"
+    },
+    {
+      "city": "成都",
+      "venue": "木木美术馆",
+      "onView": "pending",
+      "upcoming": "pending"
+    },
+    {
+      "city": "东莞",
+      "venue": "东莞市博物馆",
+      "onView": "unverified",
+      "upcoming": "compared",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://webzdg.sun0769.com/web/news/content/972115?share=1",
+      "note": "比对银器展与敦煌预告；全馆临展档期待核"
+    },
+    {
+      "city": "东莞",
+      "venue": "鸦片战争博物馆",
+      "onView": "pending",
+      "upcoming": "pending"
+    },
+    {
+      "city": "东莞",
+      "venue": "东莞展览馆",
+      "onView": "pending",
+      "upcoming": "pending"
+    },
+    {
+      "city": "东莞",
+      "venue": "岭南美术馆",
+      "onView": "pending",
+      "upcoming": "pending"
+    },
+    {
+      "city": "东莞",
+      "venue": "莞城美术馆",
+      "onView": "pending",
+      "upcoming": "pending"
+    },
+    {
+      "city": "东莞",
+      "venue": "松山湖望野博物馆",
+      "onView": "pending",
+      "upcoming": "pending"
+    },
+    {
+      "city": "东莞",
+      "venue": "松山湖盒子美术馆",
+      "onView": "pending",
+      "upcoming": "pending"
+    },
+    {
+      "city": "广州",
+      "venue": "广东省博物馆",
+      "onView": "unverified",
+      "upcoming": "unverified",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://www.gdmuseum.org.cn/cn/col48/18248",
+      "note": "已用官网核实黄金浪潮；全馆目录待进一步比对"
+    },
+    {
+      "city": "广州",
+      "venue": "广州博物馆",
+      "onView": "pending",
+      "upcoming": "pending"
+    },
+    {
+      "city": "广州",
+      "venue": "南越王博物院",
+      "onView": "unverified",
+      "upcoming": "unverified",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://www.nywmuseum.org.cn/News/Details/yfzx?nid=12605",
+      "note": "王宫临展补入，王墓展区待核"
+    },
+    {
+      "city": "广州",
+      "venue": "广州艺术博物院",
+      "onView": "unverified",
+      "upcoming": "unverified",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://www.gzwxb.gov.cn/context/contextId/216710",
+      "note": "补城市史展；全馆目录待核"
+    },
+    {
+      "city": "广州",
+      "venue": "广东美术馆",
+      "onView": "unverified",
+      "upcoming": "unverified",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://www.gdmoa.org/",
+      "note": "新馆公开目录已比对并补项，其他馆区待核"
+    },
+    {
+      "city": "广州",
+      "venue": "广州美术学院大学城美术馆",
+      "onView": "pending",
+      "upcoming": "pending"
+    },
+    {
+      "city": "广州",
+      "venue": "时代美术馆",
+      "onView": "pending",
+      "upcoming": "pending"
+    },
+    {
+      "city": "深圳",
+      "venue": "深圳博物馆",
+      "onView": "compared",
+      "upcoming": "unverified",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://www.shenzhenmuseum.com/ehuigu",
+      "note": "同心路、金田路馆临展已比对"
+    },
+    {
+      "city": "深圳",
+      "venue": "南山博物馆",
+      "onView": "pending",
+      "upcoming": "pending"
+    },
+    {
+      "city": "深圳",
+      "venue": "深圳美术馆",
+      "onView": "pending",
+      "upcoming": "pending"
+    },
+    {
+      "city": "深圳",
+      "venue": "深圳市当代艺术与城市规划馆",
+      "onView": "pending",
+      "upcoming": "pending"
+    },
+    {
+      "city": "深圳",
+      "venue": "关山月美术馆",
+      "onView": "unverified",
+      "upcoming": "unverified",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://wtl.sz.gov.cn/ztzl_78228/zdly/ssmsg/gzdt_81831/content/post_13001915.html",
+      "note": "比对高剑父展；全馆目录待核"
+    },
+    {
+      "city": "深圳",
+      "venue": "海上世界文化艺术中心",
+      "onView": "pending",
+      "upcoming": "pending"
+    },
+    {
+      "city": "深圳",
+      "venue": "坪山美术馆",
+      "onView": "unverified",
+      "upcoming": "unverified",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://www.sz.gov.cn/szzt2010/szwtt/wthd/content/mpost_13094710.html",
+      "note": "找到双展公告，元旦是否仍展待核"
+    },
+    {
+      "city": "深圳",
+      "venue": "何香凝美术馆",
+      "onView": "compared",
+      "upcoming": "unverified",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://hxnart.org.cn/cn/category/exhibition-list",
+      "note": "官网在展目录三项均已比对"
+    },
+    {
+      "city": "深圳",
+      "venue": "观澜美术馆",
+      "onView": "unverified",
+      "upcoming": "unverified",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://wtl.sz.gov.cn/ztzl_78228/tszl/ggwhtyly/whzxxx/content/post_13098954.html",
+      "note": "确认开馆临展，其他排期待核"
+    }
+  ],
   "checks": [
     {
       "city": "成都",
