@@ -1,8 +1,38 @@
 {
-  "publishedDate": "2026-12-22",
+  "publishedDate": "2026-12-29",
   "lastCompleteCheck": null,
-  "scope": "本周重建与扩充；仍有未完成入口，不宣称全覆盖",
+  "scope": "元旦前部分核查；沿用未完成入口，不代表六城全量",
   "checks": [
+    {
+      "city": "成都",
+      "layer": "B",
+      "name": "第56届成都灯会公众开放",
+      "source": "https://ent.scol.com.cn/wh/202612/83381783.html",
+      "status": "checked",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://ent.scol.com.cn/wh/202612/83381783.html",
+      "result": "12月26日公众开放，至2月21日；具体入园时段以票务为准"
+    },
+    {
+      "city": "深圳",
+      "layer": "A1",
+      "name": "何香凝美术馆展览目录",
+      "source": "https://hxnart.org.cn/cn/category/exhibition-list",
+      "status": "checked",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://hxnart.org.cn/cn/category/exhibition-list",
+      "result": "核对年画展，入馆细则待查"
+    },
+    {
+      "city": "东莞",
+      "layer": "B",
+      "name": "松山湖迎新联动",
+      "source": "https://www.xkb.com.cn/articleDetail/546992",
+      "status": "pending",
+      "checkedAt": "2026-12-29",
+      "evidence": "https://www.xkb.com.cn/articleDetail/546992",
+      "result": "媒体列12月26日—1月3日；分场地节目待主办方复核"
+    },
     {
       "city": "成都",
       "layer": "B",
