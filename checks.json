@@ -1,8 +1,98 @@
 {
   "publishedDate": "2026-12-29",
   "lastCompleteCheck": null,
-  "scope": "元旦前部分核查；沿用未完成入口，不代表六城全量",
+  "scope": "元旦前部分核查，补查成都特展、临展及亲子活动；不代表六城全量",
   "checks": [
+    {
+      "city": "成都",
+      "layer": "A1/B",
+      "name": "天府非遗双年展·首轮织绣体验",
+      "source": "https://static.cdsb.com/micropub/Articles/202612/02db57bfdefd97cbbb99066213273fe6.html",
+      "evidence": "https://static.cdsb.com/micropub/Articles/202612/02db57bfdefd97cbbb99066213273fe6.html",
+      "checkedAt": "2026-12-29",
+      "status": "checked",
+      "result": "核对公开展讯或活动；不代表场馆全量及实时余票已查"
+    },
+    {
+      "city": "成都",
+      "layer": "A1/B",
+      "name": "万水千山 情深意长——长征路上的民族团结",
+      "source": "https://www.scmuseum.cn/Visit/Exhibition/ExhibitiomReview",
+      "evidence": "https://www.scmuseum.cn/Visit/Exhibition/ExhibitiomReview",
+      "checkedAt": "2026-12-29",
+      "status": "checked",
+      "result": "核对公开展讯或活动；不代表场馆全量及实时余票已查"
+    },
+    {
+      "city": "成都",
+      "layer": "A1/B",
+      "name": "盛世修典——“中国历代绘画大系”成果展·成都特展",
+      "source": "https://www.nbd.com.cn/articles/2026-12-22/4684777.html",
+      "evidence": "https://www.nbd.com.cn/articles/2026-12-22/4684777.html",
+      "checkedAt": "2026-12-29",
+      "status": "checked",
+      "result": "核对公开展讯或活动；不代表场馆全量及实时余票已查"
+    },
+    {
+      "city": "成都",
+      "layer": "A1/B",
+      "name": "东方既白——纪念李可染诞辰120周年艺术研究展",
+      "source": "https://news.chengdu.cn/2026/1227/6b30a655821d4740138cb9e8.shtml",
+      "evidence": "https://news.chengdu.cn/2026/1227/6b30a655821d4740138cb9e8.shtml",
+      "checkedAt": "2026-12-29",
+      "status": "checked",
+      "result": "核对公开展讯或活动；不代表场馆全量及实时余票已查"
+    },
+    {
+      "city": "成都",
+      "layer": "A1/B",
+      "name": "功侔鲁壁——故宫文物南迁纪念展",
+      "source": "https://www.scu.edu.cn/info/1202/40659.htm",
+      "evidence": "https://www.scu.edu.cn/info/1202/40659.htm",
+      "checkedAt": "2026-12-29",
+      "status": "checked",
+      "result": "核对公开展讯或活动；不代表场馆全量及实时余票已查"
+    },
+    {
+      "city": "成都",
+      "layer": "A1/B",
+      "name": "腹喜：万物同席——邱炯炯个展",
+      "source": "https://www.a4artmuseum.com/a4-art-museum/a4-art-museum-exhibitions/",
+      "evidence": "https://www.a4artmuseum.com/a4-art-museum/a4-art-museum-exhibitions/",
+      "checkedAt": "2026-12-29",
+      "status": "checked",
+      "result": "核对公开展讯或活动；不代表场馆全量及实时余票已查"
+    },
+    {
+      "city": "成都",
+      "layer": "A1/B",
+      "name": "太阳，星辰，大地与我们：中国史前陶器艺术特展",
+      "source": "https://art.china.cn/txt/2026-09/30/content_43496589.htm",
+      "evidence": "https://art.china.cn/txt/2026-09/30/content_43496589.htm",
+      "checkedAt": "2026-12-29",
+      "status": "checked",
+      "result": "核对公开展讯或活动；不代表场馆全量及实时余票已查"
+    },
+    {
+      "city": "成都",
+      "layer": "A1/B",
+      "name": "幻启新元，智赴华章——成都科幻馆元旦活动",
+      "source": "https://news.chengdu.cn/2026/1227/6b311188821d4740138cca0e.shtml",
+      "evidence": "https://news.chengdu.cn/2026/1227/6b311188821d4740138cca0e.shtml",
+      "checkedAt": "2026-12-29",
+      "status": "checked",
+      "result": "核对公开展讯或活动；不代表场馆全量及实时余票已查"
+    },
+    {
+      "city": "成都",
+      "layer": "A1/B",
+      "name": "金沙遗址博物馆开闭馆公告",
+      "source": "https://www.jinshasitemuseum.com/node/179",
+      "evidence": "https://www.jinshasitemuseum.com/node/179",
+      "checkedAt": "2026-12-29",
+      "status": "checked",
+      "result": "馆方列至2027年4月30日闭馆，元旦不作开放推荐"
+    },
     {
       "city": "成都",
       "layer": "B",
