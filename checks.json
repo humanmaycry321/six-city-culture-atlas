@@ -1,5 +1,5 @@
 {
-  "publishedDate": "2026-12-29",
+  "publishedDate": "2026-12-31",
   "lastCompleteCheck": null,
   "scope": "元旦前四城展讯补查；逐馆账含未完成入口，不代表六城全量",
   "venueChecks": [
@@ -275,6 +275,25 @@
     }
   ],
   "checks": [
+    {
+      "city": "东莞",
+      "layer": "B",
+      "name": "东莞博物馆跨年公开活动",
+      "source": "https://webzdg.sun0769.com/web/news/content/972115?share=1",
+      "evidence": "https://webzdg.sun0769.com/web/news/content/972115?share=1",
+      "checkedAt": "2026-12-31",
+      "status": "checked",
+      "result": "复核36小时连续开放及夜场分时预约；未查实时余位"
+    },
+    {
+      "city": "成都",
+      "layer": "A0",
+      "name": "天府有约·文化展览节日补漏",
+      "source": "https://pandacd.cccic.org.cn/tf_show.html",
+      "checkedAt": "2026-12-31",
+      "status": "failed",
+      "result": "外部检索连接失败；不能据此确认无展"
+    },
     {
       "city": "成都",
       "layer": "A1/B",
